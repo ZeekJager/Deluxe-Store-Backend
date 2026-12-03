@@ -16,6 +16,12 @@ target/
 # Ignore the images folder
 images/
 
+# Local JDK copy (hundreds of MB, never commit)
+oracleJdk-25/
+
+# Local environment
+.env
+
 
 ### IntelliJ IDEA ###
 .idea

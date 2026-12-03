@@ -1,0 +1,7 @@
+target/
+oracleJdk-25/
+images/
+.idea/
+.git/
+*.iml
+HELP.md
